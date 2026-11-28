@@ -64,7 +64,7 @@ export default function Contacts({ tel, address, time, email, className }: Conta
                 </li>
             }
             <li>
-                <a href='https://n827290.alteg.io/' className='underline'>{t('CTA title')}</a>
+                <a href={CONTACTS.bookingLink || '/'} className='underline' target='_blank'>{t('CTA title')}</a>
             </li>
         </ul>
     )

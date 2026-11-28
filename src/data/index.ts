@@ -336,5 +336,6 @@ export const CONTACTS = {
         instagram: ['https://www.instagram.com/beauty.my.way'],
         telegram: ['https://t.me/+34643942528'],
         whatsapp: ['https://wa.me/34643942528']
-    }
+  },
+    bookingLink: 'https://cliniccards.com/booking/PW3TcMDMRhz_xURzPUx-kxPGFgl9zgV2?utm_source=ig&utm_medium=social&utm_content=link_in_bio&fbclid=PAdGRleAV1ALZleHRuA2FlbQIxMQBwZG9mAmZkaWQWUS-kXi49quurmrZRcoquZnsZurQwM3NydGMGYXBwX2lkDzEyNDAyNDU3NDI4NzQxNAABp5gRp2fdIRNJ6YSWhQe4FRctR5ApaGkke7SDT1XKuNtk4V6pF7Y-UxoYRu6p_aem_LZmfPAlTQ2j3YSifx-kTSA'
 };
